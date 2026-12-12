@@ -16,6 +16,8 @@ tags: [JavaScript, Leaflet, OpenStreetMap, Wandrer, Graph algorithms, IndexedDB]
 cover: cover.jpg
 cover_alt: "Squadrats tiles over a topographic map: a planned ride in pink, its new tiles in yellow, the yard it gains hatched in green, two clusters it connects in red"
 cover_ratio: 1800 / 600
+icon: icon-rail.webp
+icon_alt: "The Square Squire icon: a bike riding across green map tiles towards a flag"
 links:
   - {label: Open the tool, url: "https://florentchevallier.github.io/square-squire/", primary: true, card: true}
   - {label: Source code, url: "https://github.com/florentchevallier/square-squire"}
