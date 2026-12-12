@@ -110,8 +110,7 @@ own tiles and rides, and decided what stayed. The assistant did most of the typi
 
 ## What comes next
 
-- Feedback from other players, starting with the [r/tilehunting](https://www.reddit.com/r/tilehunting/) community, and tests far
-  from Munich: west of Greenwich and south of the equator.
+- Feedback from other players.
 - Compare exporting waypoints and a route, to see which imports better into route planners.
 
 ## Data and credits
