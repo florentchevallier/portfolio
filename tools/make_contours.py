@@ -19,7 +19,7 @@ from pathlib import Path
 
 import numpy as np
 from contourpy import contour_generator
-from scipy.ndimage import gaussian_filter
+from scipy.ndimage import gaussian_filter, maximum_filter
 
 W, H = 1600, 900          # SVG viewBox
 GRID = (450, 253)         # sampling grid (cols, rows)
@@ -107,12 +107,14 @@ def main() -> None:
         if paths:
             groups.append(f'<g class="lv" style="--i:{i}">' + "".join(paths) + "</g>")
 
-    # survey triangle on the highest point inside a window that keeps the label
-    # comfortably on screen (right of centre, not at an edge)
-    x0, x1 = int(0.62 * cols), int(0.80 * cols)
-    y0, y1 = int(0.22 * rows), int(0.72 * rows)
+    # survey triangle on the highest true hilltop inside a window that keeps the label
+    # comfortably on screen: right of centre and around mid-height, so the cropped hero
+    # never hides it behind the navigation bar
+    x0, x1 = int(0.62 * cols), int(0.85 * cols)
+    y0, y1 = int(0.40 * rows), int(0.55 * rows)
     win = z[y0:y1, x0:x1]
-    wy, wx = np.unravel_index(np.argmax(win), win.shape)
+    tops = win == maximum_filter(z, size=15)[y0:y1, x0:x1]   # local maxima only, not slopes
+    wy, wx = np.unravel_index(np.argmax(np.where(tops, win, -np.inf)), win.shape)
     ix, iy = x0 + wx, y0 + wy
     mx, my = ix * sx, iy * sy
     svg = (

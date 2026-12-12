@@ -146,7 +146,7 @@ p { margin: 0 0 1em; }
 .hero {
   position: relative; isolation: isolate; overflow: hidden;
   display: grid; align-items: center;
-  min-height: clamp(30rem, 76vh, 44rem);
+  min-height: clamp(26rem, 58vh, 34rem);
   border-bottom: 1px solid var(--line);
 }
 .hero-art { position: absolute; inset: 0; z-index: -1; }
@@ -171,7 +171,7 @@ p { margin: 0 0 1em; }
   paint-order: stroke; stroke: var(--paper); stroke-width: 7px; stroke-linejoin: round;
 }
 
-.hero-copy { padding-block: clamp(3rem, 8vw, 5rem); }
+.hero-copy { padding-block: clamp(2rem, 5vw, 3.25rem); }
 .hero h1 {
   font-size: clamp(3.2rem, 10vw, 7rem); font-weight: 800; letter-spacing: -.04em; line-height: .92;
   max-width: 9ch;
