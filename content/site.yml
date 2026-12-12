@@ -10,7 +10,7 @@ description: >-
   Portfolio of Florent Chevallier, geomatician and GIS developer in Munich.
   Case studies on geodata automation, desktop and QGIS tools, and interactive web maps.
 work_description: >-
-  Case studies by Florent Chevallier: a GPX and Strava desktop app with a QGIS plugin, an interactive geography game built on real relief data, and a solution to customise Wahoo bicycle computers' maps.
+  Case studies by Florent Chevallier: a GPX and Strava desktop app with a QGIS plugin, an interactive geography game built on real relief data, a solution to customise Wahoo bicycle computers' maps, and a browser planner for the Squadrats tile game.
 
 # The address is assembled in the browser so it is not sitting in the HTML for scrapers.
 email:
